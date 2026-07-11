@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Iván.
 
-<!--
-**ivansolano-1/ivansolano-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Systems Engineering student at Instituto Tecnológico de Tijuana, specializing in Software Development.
 
-Here are some ideas to get you started:
+I'm interested in backend development, cloud computing, and IoT systems. I enjoy building practical software using technologies such as C#, Python, Docker, AWS, SQL, and Linux.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+- C#
+- Python
+- JavaScript
+- SQL
+- Docker
+- AWS
+- Linux
+- Git
+- Grafana
+- Prometheus
+- InfluxDB
+- MQTT
+
+## Current Focus
+
+- Backend Development
+- Cloud Computing
+- Software Architecture
+- Distributed Systems
+
+## Contact
+
+LinkedIn: linkedin.com/in/ivansolanocortez
+
+Email: ivanzot147@gmail.com
