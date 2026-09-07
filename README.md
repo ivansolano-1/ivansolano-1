@@ -21,7 +21,7 @@ I'm interested in backend development, cloud computing, and IoT systems. I enjoy
 
 ## Current Focus
 
-- Backend Development
+- Full Stack Development
 - Cloud Computing
 - Software Architecture
 - Distributed Systems
